@@ -1,16 +1,15 @@
-## Hi there 👋
+# 你好，我是 Jyu 👋
 
-<!--
-**Jyu-Phys/Jyu-Phys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> 🔬 一名专注**原子与分子物理**的基础研究人员。
+> 致力于通过计算模拟与底层硬件探索物理世界的运转规律，同时保持对前沿技术与宏观世界的跨界好奇心。
 
-Here are some ideas to get you started:
+### 🛠️ 研究领域与技术栈
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **计算物理与模拟:**
+
+### 🌱 目前正在进行
+- 推进原子与分子物理领域的底层计算与基础研究。
+
+### 📫 如何联系我
+- ✉️ 邮箱：[]
+- 💬 微信/QQ：[]
